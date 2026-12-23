@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "lucentdread.startup-apps",
+  "name": "Startup Apps",
+  "version": "1.0.0",
+  "author": "LucentDread",
+  "license": "MIT",
+  "description": "See everything that starts with your session, from Hyprland's configuration and from autostart entries, turn it on or off, and add applications.",
+  "kinds": ["bar-widget", "panel"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml",
+    "panel": "Editor.qml"
+  },
+  "barWidget": {
+    "displayName": "Startup Apps",
+    "description": "Choose the applications that start with your session",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
